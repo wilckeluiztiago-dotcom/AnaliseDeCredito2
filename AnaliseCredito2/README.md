@@ -19,27 +19,32 @@ O sistema implementa rigorosamente modelos matemáticos de ponta.
 
 ### 1. Modelo de Vasicek (Taxas de Juros)
 Utilizado para simular a taxa livre de risco e spread de crédito.
-$$ dr_t = \kappa(\theta - r_t)dt + \sigma dW_t $$
+![Vasicek Equation](https://latex.codecogs.com/gif.latex?dr_t%20%3D%20%5Ckappa%28%5Ctheta%20-%20r_t%29dt%20%2B%20%5Csigma%20dW_t)
+
 Onde:
-*   $\kappa$: Velocidade de reversão à média
-*   $\theta$: Nível de longo prazo
-*   $\sigma$: Volatilidade
-*   $dW_t$: Incremento de Wiener
+*   `κ`: Velocidade de reversão à média
+*   `θ`: Nível de longo prazo
+*   `σ`: Volatilidade
+*   `dW_t`: Incremento de Wiener
 
 ### 2. Modelo de Crédito Estrutural (Merton)
 Baseado na teoria de opções para prever default.
-$$ V_t = S_t N(d_1) - K e^{-rT} N(d_2) $$
+![Merton Value](https://latex.codecogs.com/gif.latex?V_t%20%3D%20S_t%20N%28d_1%29%20-%20K%20e%5E%7B-rT%7D%20N%28d_2%29)
+
 Distância para o Default (DD):
-$$ DD = \frac{\ln(V_0/K) + (\mu - 0.5\sigma^2)T}{\sigma\sqrt{T}} $$
+
+![Distance to Default](https://latex.codecogs.com/gif.latex?DD%20%3D%20%5Cfrac%7B%5Cln%28V_0%2FK%29%20%2B%20%28%5Cmu%20-%200.5%5Csigma%5E2%29T%7D%7B%5Csigma%5Csqrt%7BT%7D%7D)
 
 ### 3. Capital Regulatório (Basileia II/III)
 Cálculo do capital baseado no modelo de fator único de risco (ASRF).
-$$ K = LGD \cdot \left[ N\left( \frac{N^{-1}(PD) + \sqrt{\rho}N^{-1}(0.999)}{\sqrt{1-\rho}} \right) - PD \right] $$
+![Capital Regulatory](https://latex.codecogs.com/gif.latex?K%20%3D%20LGD%20%5Ccdot%20%5Cleft%5B%20N%5Cleft%28%20%5Cfrac%7BN%5E%7B-1%7D%28PD%29%20%2B%20%5Csqrt%7B%5Crho%7DN%5E%7B-1%7D%280.999%29%7D%7B%5Csqrt%7B1-%5Crho%7D%7D%20%5Cright%29%20-%20PD%20%5Cright%5D)
 
 ### 4. Value at Risk (VaR) e Expected Shortfall (CVaR)
 Métricas de risco de cauda calculadas via simulação de Monte Carlo com 10.000 cenários.
-$$ VaR_{\alpha}(L) = \inf \{ l \in \mathbb{R} : P(L > l) \le 1-\alpha \} $$
-$$ CVaR_{\alpha}(L) = E[L | L \ge VaR_{\alpha}(L)] $$
+
+![VaR](https://latex.codecogs.com/gif.latex?VaR_%7B%5Calpha%7D%28L%29%20%3D%20%5Cinf%20%5C%7B%20l%20%5Cin%20%5Cmathbb%7BR%7D%20%3A%20P%28L%20%3E%20l%29%20%5Cle%201-%5Calpha%20%5C%7D)
+
+![CVaR](https://latex.codecogs.com/gif.latex?CVaR_%7B%5Calpha%7D%28L%29%20%3D%20E%5BL%20%7C%20L%20%5Cge%20VaR_%7B%5Calpha%7D%28L%29%5D)
 
 ---
 
