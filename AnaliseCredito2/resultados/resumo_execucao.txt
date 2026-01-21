@@ -1,0 +1,29 @@
+============================================================
+SISTEMA DE ANÁLISE DE CRÉDITO (SAAC-BR)
+Autor: Luiz Tiago Wilcke
+Data: 21/01/2026 15:59
+============================================================
+
+CARTEIRA
+  Operações: 24,757
+  Taxa Default: 9.79%
+
+MODELO PD
+  auc: 0.6052
+  gini: 0.2105
+  ks: 0.1541
+  brier: 0.2414
+  log_loss: 0.6757
+
+ANÁLISE DE RISCO
+  media: R$ 94,025,618
+  desvio: R$ 31,793,415
+  mediana: R$ 93,349,623
+  min: R$ 10,244,836
+  max: R$ 195,970,181
+  var_95: R$ 147,353,411
+  var_99: R$ 166,491,222
+  var_999: R$ 185,508,081
+  cvar_99: R$ 174,552,412
+  skewness: 0.1285
+  kurtosis: -0.4554
